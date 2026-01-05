@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Vinayak Kumbhar
 
-<!--
-**vinu478k/vinu478k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Sr.Software Engineer|Node.js|Backend Engineer|AI Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 4+ years of experience in Backend Development
+- Strong in Node.js, JavaScript, MongoDB, SQL
+- Experience with AWS EC2, S3, Microservices
+- Currently learning **Generative AI & LLMs**
+- Interested in AI-driven backend systems
+
+---
+
+## 🛠️ Tech Stack
+- **Backend:** Node.js, Express, Python
+- **Frontend:** HTML, CSS, Bootstrap, React (Basics)
+- **Databases:** MongoDB, MySQL, SQL Server
+- **Cloud:** AWS EC2, S3
+- **AI:** LangChain, RAG, OpenAI, Vector DBs
+
+---
+
+## 📫 Contact Me
+- 📧 Email: vinayak478k@gmail.com
+- 🔗 LinkedIn: https://linkedin.com/in/your-link
+- 🌐 Portfolio: https://vinu478k.github.io/Vinayak-portfolio/
+
+---
+⭐ *Always learning. Always building.*
