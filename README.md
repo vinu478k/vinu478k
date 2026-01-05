@@ -24,7 +24,7 @@
 
 ## 📫 Contact Me
 - 📧 Email: vinayak478k@gmail.com
-- 🔗 LinkedIn: https://linkedin.com/in/your-link
+- 🔗 LinkedIn: https://www.linkedin.com/in/vinayak-kumbhar-backend-developer/
 - 🌐 Portfolio: https://vinu478k.github.io/Vinayak-portfolio/
 
 ---
